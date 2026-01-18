@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Global Route Network Visualizer",
+  "description": "An interactive aviation-style map for creating and managing global airline radiation networks with curved routes, animations, and high-quality visualizations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
